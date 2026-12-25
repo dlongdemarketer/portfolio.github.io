@@ -26,10 +26,25 @@ The token works like a password. Never put it in this repository, an email or a 
 
 1. Open `https://USERNAME.github.io/#edit`.
 2. Enter the repository as `USERNAME/USERNAME.github.io`, paste the token, and sign in. Choose **Stay signed in** only on your own device.
-3. Click any text to change it. Add photos, videos and links, then click **Save**.
+3. Use **Content** to change words, photos, videos and links. Use **Design** to change how things look. Then click **Save**.
 4. The public page can take up to 10 minutes to show the change. The editor always opens the newest saved version.
 
 Make several changes, then save once. GitHub Pages has a soft limit of 10 updates an hour.
+
+## Change the design
+
+1. Click **Design** in the bottom bar, then click any box.
+2. Drag **Move** to position it, or drag an image directly. Drag the small squares to resize. Hold Alt while moving to turn off snapping.
+3. Use the style bar for font, size, bold, italic, underline, colours, alignment, spacing and corners.
+4. To style only some words, select them first.
+5. **Select group** picks the larger box around the current one. **Reset box** returns a box to its original look.
+6. **Desktop** and **Phone** keep separate positions, sizes, text sizes and alignment. Fonts, bold, italic and colours are shared.
+
+## Install a new version of index.html
+
+1. Save and close the editor, then upload the new `index.html` over the old one.
+2. Wait up to 10 minutes and open the `#edit` address. The editor finds your earlier content in the repository history.
+3. Check it and click **Save**. Until you save, visitors see the starter content.
 
 ## Good to know
 
