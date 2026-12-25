@@ -40,6 +40,14 @@ Make several changes, then save once. GitHub Pages has a soft limit of 10 update
 5. **Select group** picks the larger box around the current one. **Reset box** returns a box to its original look.
 6. **Desktop** and **Phone** keep separate positions, sizes, text sizes and alignment. Fonts, bold, italic and colours are shared.
 
+## Add your own boxes
+
+1. Scroll to the part of the page where you want the box.
+2. In **Design**, click **Add box** and choose **Text**, **Photo** or **Video**.
+3. Drag it into place and resize it. If it covers other content, make room by selecting the section and dragging its bottom edge down.
+4. Use **Replace or link** to change a photo or video or link it to a post. Use **Duplicate** or **Delete box** as needed.
+5. Click **Phone** to check it there. On phones, added boxes sit at the end of their section until you move them.
+
 ## Install a new version of index.html
 
 1. Save and close the editor, then upload the new `index.html` over the old one.
